@@ -1,0 +1,2 @@
+The basis of the UAV FlightGear model was the [Rascal 110](http://wiki.flightgear.org/Rascal_110) drone. 
+The model has been modified to suit the project better. In particular, a new autopilot has been implemented. 
